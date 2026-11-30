@@ -1,0 +1,8 @@
+{
+  "name": "portfolio-ian-pedro",
+  "version": "2.6.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.cjs"
+  }
+}
